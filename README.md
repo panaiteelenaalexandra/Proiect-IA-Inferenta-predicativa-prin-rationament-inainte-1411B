@@ -1,0 +1,1 @@
+# Proiect-IA---Inferen-predicativ-prin-ra-ionament-nainte-1411B
