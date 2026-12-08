@@ -1,1 +1,2 @@
-# Proiect-IA---Inferen-predicativ-prin-ra-ionament-nainte-1411B
+Aplicație interactiva de tip asistent de depanare care identifică automat problemele de conexiune la internet pornind de la simptomele observate de utilizator. Folosind motorul de inferență prin raționament înainte, programul combină faptele introduse (de exemplu: lipsă internet, ping reușit spre router) cu un set de reguli logice pentru a deduce cauza exactă a defecțiunii și a afișa soluția recomandată pas cu pas. Demonstrăm si două teoreme matematice (paralelismul dreptelor și antisimetria ciclului de divizibilitate)
+
